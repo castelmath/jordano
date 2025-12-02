@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cadastro de Usuários</h1>
+
+        <form id="formCadastro">
+            <label>Nome:</label>
+            <input type="text" name="nome" id="nome">
+
+            <label>Email:</label>
+            <input type="text" name="email" id="email">
+
+            <label>Senha:</label>
+            <input type="password" name="senha" id="senha">
+
+            <button type="button" id="btnEnviar">Enviar</button>
+
+            <p id="mensagemErro" class="erro oculto">Preencha todos os campos!</p>
+            <p id="mensagemDuplicado" class="erro oculto">Cadastro já existe!</p>
+        </form>
+
+        <h2>Lista de Cadastros</h2>
+        <ul id="listaCadastros"></ul>
+
+        <button id="btnLimpar">Limpar Lista</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
